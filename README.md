@@ -135,6 +135,9 @@ az role assignment create --assignee-object-id $PID --assignee-principal-type Se
 - Add remediation for `malicious`: soft-delete the message across mailboxes with the Defender API, and block the sender.
 - Tune the weights from real analyst verdicts, and track the false-negative rate before enabling auto-close.
 
+## How this was built
+Developed with AI assistance: Claude Code implemented most of the code, and later changes also went through an independent Codex review in my multi-agent lab. I set the requirements and reviewed every change, and CI runs the unit tests on every push.
+
 ## Repo layout
 ```
 src/triage/            scoring engine (pure Python, no dependencies)
